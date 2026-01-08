@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MrCar - Επικοινωνία</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Menu -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🚗 MrCar</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Αρχική Σελίδα</a></li>
+                <li><a href="cars.html">Λίστα Αυτοκινήτων</a></li>
+                <li><a href="contact.html" class="active">Επικοινωνία</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Επικοινωνία</h1>
+            <p>Στείλτε μας το μήνυμά σας και θα επικοινωνήσουμε μαζί σας σύντομα</p>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-form-wrapper">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Όνομα *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="surname">Επίθετο *</label>
+                            <input type="text" id="surname" name="surname" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Μήνυμα *</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-button">Αποστολή Μηνύματος</button>
+                </form>
+                
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <h3>✓ Επιτυχία!</h3>
+                    <p>Το μήνυμά σας στάλθηκε επιτυχώς. Θα επικοινωνήσουμε μαζί σας σύντομα!</p>
+                </div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <div class="info-box">
+                    <h3>📍 Διεύθυνση</h3>
+                    <p>Λεωφόρος Αθηνών 123<br>Αθήνα, 10431</p>
+                </div>
+                <div class="info-box">
+                    <h3>📞 Τηλέφωνο</h3>
+                    <p>+30 210 1234567<br>+30 694 1234567</p>
+                </div>
+                <div class="info-box">
+                    <h3>✉️ Email</h3>
+                    <p>info@mrcar.gr<br>sales@mrcar.gr</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 MrCar. Όλα τα δικαιώματα κατοχυρωμένα.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
